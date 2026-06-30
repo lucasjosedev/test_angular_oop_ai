@@ -1,0 +1,25 @@
+<form (ngSubmit)="onSubmit()">
+  <h2>Login</h2>
+
+  <app-input
+    label="Email"
+    type="email"
+    placeholder="Enter your email"
+    [(value)]="email"
+  />
+
+  <app-input
+    label="Password"
+    type="password"
+    placeholder="Enter your password"
+    [(value)]="password"
+  />
+
+  <app-button type="submit" [disabled]="loading">
+    {{ loading ? 'Logging in...' : 'Login' }}
+  </app-button>
+
+  @if (message) {
+    <p class="message">{{ message }}</p>
+  }
+</form>
