@@ -1,0 +1,36 @@
+<div class="login-container">
+  <div class="login-card">
+    <h1>Login</h1>
+
+    <app-input
+      label="Email"
+      type="email"
+      placeholder="Enter your email"
+      [disabled]="isSubmitting"
+      [required]="true"
+      [validationMessage]="emailValidationMessage ?? ''"
+      (valueChange)="onEmailChange($event)"
+      (blur)="onEmailBlur()"
+    ></app-input>
+
+    <app-input
+      label="Password"
+      type="password"
+      placeholder="Enter your password"
+      [disabled]="isSubmitting"
+      [required]="true"
+      (valueChange)="onPasswordChange($event)"
+    ></app-input>
+
+    @if (errorMessage) {
+      <div class="error-banner">{{ errorMessage }}</div>
+    }
+
+    <app-button
+      label="Login"
+      type="submit"
+      [disabled]="!isFormValid || isSubmitting"
+      (click)="onSubmit()"
+    ></app-button>
+  </div>
+</div>

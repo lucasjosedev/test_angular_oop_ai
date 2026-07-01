@@ -1,0 +1,46 @@
+.input-group
+  display: flex
+  flex-direction: column
+  gap: 4px
+  margin-bottom: 16px
+
+  label
+    font-size: 14px
+    font-weight: 500
+    color: #333
+
+  input
+    padding: 10px 12px
+    font-size: 16px
+    border: 1px solid #ccc
+    border-radius: 4px
+    outline: none
+    transition: border-color 0.2s ease
+
+    &:focus
+      border-color: #1976d2
+
+  &.focused input
+    border-color: #1976d2
+
+  &.filled input
+    border-color: #4caf50
+
+  &.invalid input
+    border-color: #f44336
+
+  &.invalid .error-message
+    color: #f44336
+    font-size: 12px
+    margin-top: 2px
+
+  &.disabled
+    opacity: 0.6
+
+    input
+      cursor: not-allowed
+      background-color: #f5f5f5
+
+  .error-message
+    font-size: 12px
+    margin-top: 2px

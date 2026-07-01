@@ -1,0 +1,22 @@
+<div
+  class="input-group"
+  [class.focused]="focused"
+  [class.filled]="!!value"
+  [class.invalid]="!!validationMessage"
+  [class.disabled]="disabled"
+>
+  <label>{{ label }}</label>
+  <input
+    [type]="type"
+    [placeholder]="placeholder"
+    [disabled]="disabled"
+    [required]="required"
+    [value]="value"
+    (input)="onInput($event)"
+    (focus)="onFocus()"
+    (blur)="onBlur()"
+  />
+  @if (validationMessage) {
+    <span class="error-message">{{ validationMessage }}</span>
+  }
+</div>
