@@ -1,5 +1,5 @@
 {
-  "name": "oop-ai",
+  "name": "test-angular-oop-ai",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:oop_ai": "node dist/oop_ai/server/server.mjs"
+    "serve:ssr:test_angular_oop_ai": "node dist/test_angular_oop_ai/server/server.mjs"
   },
   "private": true,
   "dependencies": {

@@ -1,4 +1,4 @@
-# AGENTS.md — oop_ai
+# AGENTS.md — test_angular_oop_ai
 
 ## Context system (OOCX)
 
@@ -20,10 +20,10 @@
 | `ng serve` | Dev server at `localhost:4200` |
 | `ng test` | Run tests in watch mode (Karma) |
 | `npm test` | Run tests once |
-| `ng build` | Production build to `dist/oop_ai` |
+| `ng build` | Production build to `dist/test_angular_oop_ai` |
 | `ng generate component path/to/name` | New standalone component |
 | `ng generate service path/to/name` | New service |
-| `serve:ssr:oop_ai` | `node dist/oop_ai/server/server.mjs` for SSR preview |
+| `serve:ssr:test_angular_oop_ai` | `node dist/test_angular_oop_ai/server/server.mjs` for SSR preview |
 
 ## Conventions
 
